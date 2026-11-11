@@ -3,6 +3,25 @@
     <channel>
         <title>iMux</title>
         <item>
+            <title>0.2.15</title>
+            <pubDate>Wed, 11 Nov 2026 13:40:19 -0500</pubDate>
+            <sparkle:version>625</sparkle:version>
+            <sparkle:shortVersionString>0.2.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- 修复终端里的乱码：程序输出的框线、方块等字符（如 Claude Code 的欢迎框）偶尔成片显示成「��」，现在能正确显示。
+- 修复 `clear` 之后旧命令行位置还留着底色和圆点的问题。
+- Finder 右键菜单新增「复制路径」：选中的文件或文件夹复制它们的路径（多选时一行一个），在窗口空白处右键复制当前目录；菜单图标改用 iMux 的图标。
+]]></description>
+            <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.15/iMux-0.2.15.zip" length="16587118" type="application/octet-stream" sparkle:edSignature="m9sDRk+F5lzoD+I5RMgYkXZC+h2IL3Sb9vm7fIntoUlNyp3Y8s4CwZV+UhD97+3hu+B3m7/t5dtt1nQgUkqLAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.15/iMux625-621.delta" sparkle:deltaFrom="621" length="1217766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="skNaihe+ZUFG2Lh6U7V+opuvtRVbHZInTANYXqLab4WUg5SH6jVvF7h9zh+cqDYWLLf9yGLGtCK++N82hvynBA=="/>
+                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.15/iMux625-617.delta" sparkle:deltaFrom="617" length="1542894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y889AnYNvi/hcTQOIsCy6zCC6slW/OCYNz64meUR1haiJj+XaubOI02jYjWFQhhqo7dXJu4T9Ygho036a3cEAA=="/>
+                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.15/iMux625-607.delta" sparkle:deltaFrom="607" length="1786622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V2d06hgmUxJt6dtgpEoZzARrXLDSMLqpChywDtSrplNAhjFCc+9HVAt3Br5W22M7CzUFVqxwR3W1aOAVA1eoBA=="/>
+                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.15/iMux625-601.delta" sparkle:deltaFrom="601" length="2148150" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0fBaA/mXLD0rXhk7qXNifCWVG4j4Avp+vzApjoA8OtxM3QTcJMQWSE+LI8HzarpSfJKSwUGHTe5CYjEbMAD9DA=="/>
+                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.15/iMux625-598.delta" sparkle:deltaFrom="598" length="2624398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="r0IR7POoUhmZZEglrbHvh8ihXVorPbMGrH5//9Fn9iZqZ7wUwdYdC+wTVB2+dw64ps1cIG9TZDtIuTBFknEkDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.14</title>
             <pubDate>Tue, 03 Nov 2026 00:05:53 -0500</pubDate>
             <sparkle:version>621</sparkle:version>
@@ -38,28 +57,6 @@
                 <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.13/iMux617-598.delta" sparkle:deltaFrom="598" length="2492238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Q+DzJFSxzLn/dIwDPQGG5WZ4X2F4fElc9BXmZQoHNBqeCgE5MbvJh/H7mYnCGEN0q+IMTkg1+cYEVCLxq8QdDw=="/>
                 <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.13/iMux617-589.delta" sparkle:deltaFrom="589" length="2716838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tkHaOd9uwF6eEa4F3BGh4ro2lz35QTRQIR7dLO3jJlm1J5lfQ1H2x8HGuaYvYaKwCYJIIYQqwRA7gSuu2QoHAg=="/>
                 <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.13/iMux617-586.delta" sparkle:deltaFrom="586" length="2748186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="f8xWT4e9JHBRubzBXEmewg21k+xvfOlmXjk9VdhTQXRCpxZk+HsVTaZ26uwHzLLdQ5Wb78HSU4uMV0Sb3x7SCg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.2.12</title>
-            <pubDate>Thu, 29 Oct 2026 16:09:37 -0400</pubDate>
-            <sparkle:version>607</sparkle:version>
-            <sparkle:shortVersionString>0.2.12</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- 左侧栏重新排版：最上面一行是会话搜索框，输入就地过滤会话（按会话名、窗口名、目录），↑↓ 选、↩ 打开、Esc 清空；「+」直接在主目录新建会话，右键可以选文件夹。
-- 端口列表和运行手册挪到左上角红绿灯旁边的图标，端口冲突的琥珀点和运行中条数照旧显示。
-- 会话分组更轻：主目录组排最前、组名照命令行提示符写；选中的会话改成浅底细边的卡片；滚动条变细。
-- 「终止会话」等危险操作的菜单项改成红字。
-- 键盘焦点从别处进入终端时，自动切到英文输入（ABC / 美国），之后仍可手动切回中文；在「设置 → 通用」里可以关掉。
-- 去掉 ⌘K 跳转面板，用左侧栏搜索框代替；终端内搜索仍是 ⌘F。
-]]></description>
-            <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.12/iMux-0.2.12.zip" length="16453731" type="application/octet-stream" sparkle:edSignature="C4pU4jg7J9LpYUPgGxvVeBn7GO7OYtDjPccEKysm0KmyiAxoHIpoQoOmFEkfrc7lTsQKaxj5Ot4ZbB+UUC9cBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.12/iMux607-601.delta" sparkle:deltaFrom="601" length="1723894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5CihNgccK2jNeXfBfdvPtYaPzY5O/of646noqIqFkAvfLfS5W+pQjibqdDHQR6sAre087GnMN7j7C9k3l88wBA=="/>
-                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.12/iMux607-598.delta" sparkle:deltaFrom="598" length="2365730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yyCUl5nnweEh6KbU82KqOI998pLHoL0vgHGtI5f/n/Ac73p7LH8SnbqGqoNoIka10jpGF64Dx5FChh/T9SA8Cw=="/>
-                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.12/iMux607-589.delta" sparkle:deltaFrom="589" length="2627130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aCjOwYUbAApbSvTncg0M56qZxiukIGPR/VMsJSM8jUeOGVukw4aEutifVgDIcUfFSBsGQnpqJe3HA88PSI4eDA=="/>
-                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.12/iMux607-586.delta" sparkle:deltaFrom="586" length="2661830" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hFZbUnBwio+Rt9vVOlqUrNCWH9Dsr98w9kIIGdVLHhzyaILuQ0+oaTnohgD+m5WgLG3LbPx/fCAHXtVF8+LzAQ=="/>
-                <enclosure url="https://github.com/InventoWise/imux-releases/releases/download/v0.2.12/iMux607-576.delta" sparkle:deltaFrom="576" length="2799362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3xOmZ0lpParMjAbWv064Z0yVVDZJAOL+4LpWLo7HMJz0TNqtQJb9qFCmqWrfpAjBrUHu9qGoU3ZMiogSAlbbCw=="/>
             </sparkle:deltas>
         </item>
     </channel>
